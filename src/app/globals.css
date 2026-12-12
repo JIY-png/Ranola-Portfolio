@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-ubuntu), ui-sans-serif, system-ui, sans-serif;
+  --color-brand-dark: #002868;
+  --color-brand-mid: #1974d2;
+  --color-brand-slate: #3e62ad;
+  --color-brand-light: #9fb6d5;
+}
+
+:root {
+  --dark-blue: #002868;
+  --brand-gradient: linear-gradient(
+    135deg,
+    #9fb6d5 0%,
+    #1974d2 18%,
+    #3e62ad 42%,
+    #4664a5 60%,
+    #002868 88%
+  );
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+.bg-brand-gradient {
+  background: var(--brand-gradient);
+}
+
+.text-brand-gradient {
+  background: linear-gradient(135deg, #9fb6d5 0%, #3b82f6 35%, #1974d2 70%, #002868 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-brand-gradient-light {
+  background: linear-gradient(135deg, #e0f2fe 0%, #93c5fd 45%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor {
+  animation: blink 1s step-end infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #002868;
+}
